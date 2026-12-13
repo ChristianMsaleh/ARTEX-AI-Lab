@@ -1,6 +1,6 @@
 # 🦉 Project: Autonomous AI Red-Team Agent (ARTEX)
 
-'''TEXT
+''''TEXT
                  1 1 1 1
                1 1 1 1 1 1 1
              1 1 1 1 1 1 1 1 1
