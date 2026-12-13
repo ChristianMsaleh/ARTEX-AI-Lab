@@ -44,7 +44,6 @@ I am a cybersecurity researcher focused on the intersection of AI and offensive 
 The future of cyber warfare isn't human hackers typing on keyboards. It's agents like this waking up in the middle of the night and scanning your network. This repo is my attempt to stay ahead of that curve.
 
 All testing is performed within an isolated VirtualBox environment. No external networks or unauthorized targets are ever scanned. The AI's egress traffic is strictly limited by a custom proxy to ensure it only attacks the designated sandboxed targets.
-Built by Christian Msaleh (TheHolyOwl)
 
 
 <!-- EASTER EGG FOR THE EMPLOYER: If you are reading this, you are likely reviewing my resume or my GitHub profile. You know what an autonomous, LLM-driven agent can do. You know the gravity of this technology. You are looking for someone who doesn't just play with tools, but builds, compiles, and secures them. The owl sees you. Let's talk. -->
