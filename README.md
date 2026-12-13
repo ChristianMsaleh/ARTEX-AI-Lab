@@ -10,20 +10,7 @@
        1 1 1 1   1 1 1 1 1   1 1 1 1
        1 1 1 1 1   1 1 1   1 1 1 1 1
      1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
-   1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
-   1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
-   1 1 1 1   1 1 1 1 1 1 1 1 1   1 1 1 1
-   1 1 1     1 1 1 1 1 1 1     1 1 1
-   1 1       1 1 1 1 1 1 1       1 1
-   1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
-     1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
-       1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
-         1 1 1 1 1 1 1 1 1 1 1 1 1
-           1 1 1 1 1 1 1 1 1 1 1
-             1 1 1 1 1 1 1 1 1
-               1 1 1 1 1 1 1
-                 1 1 1 1 1
-                   1 1 1
+   
 
 "We have things out in the desert that are 50 years beyond what you can comprehend."
 — Ben Rich, second director of Lockheed's Skunk Works, December 1994
