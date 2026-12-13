@@ -37,7 +37,7 @@ This is not a simple script; it is a compiled, distributed system.
 
 Why I Built This
 
-"This is a deployment of the BaaRai open-source ARTEX framework. My work focused on local lab configuration, Docker deployment, and network troubleshooting."
+This is a deployment of the BaaRai open-source ARTEX framework. My work focused on local lab configuration, Docker deployment, and network troubleshooting.
 
 I am a cybersecurity researcher focused on the intersection of AI and offensive security. By running an autonomous agent that can independently execute curl, sqlmap, and custom scripts against live targets, I am studying the speed at which AI can find and exploit vulnerabilities.
 
